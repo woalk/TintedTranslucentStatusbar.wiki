@@ -67,18 +67,29 @@ The default setting for Twitter should be:
 This is our starting point for changing it to a working one.
 
 The LogCat output is:
-`>TTSB: [ INFO: ] Activity is com.twitter.android.MainActivity`
-`>TTSB [VIEWTEST] ┕com.android.internal.policy.impl.PhoneWindow$DecorView`
-`>TTSB [VIEWTEST] ┕╾android.widget.LinearLayout`
-`>TTSB [VIEWTEST] ┕╾╾android.view.ViewStub`
-`>TTSB [VIEWTEST] ┕╾╾android.widget.FrameLayout (ContentView)`
-`>TTSB [VIEWTEST] ┕╾╾╾com.twitter.internal.android.widget.HiddenDrawerLayout`
-`>TTSB [VIEWTEST] ┕╾╾╾╾android.widget.LinearLayout`
-`>TTSB [VIEWTEST] ┕╾╾╾╾╾android.widget.LinearLayout`
-`>TTSB [VIEWTEST] ┕╾╾╾╾╾╾android.widget.ImageView`
-`>TTSB [VIEWTEST] ┕╾╾╾╾╾android.view.View`
-`>TTSB [VIEWTEST] ┕╾╾╾╾╾com.mobeta.android.dslv.DragSortListView`
-`[...]`
+> `>TTSB: [ INFO: ] Activity is com.twitter.android.MainActivity`
+
+> `>TTSB [VIEWTEST] ┕com.android.internal.policy.impl.PhoneWindow$DecorView`
+
+> `>TTSB [VIEWTEST] ┕╾android.widget.LinearLayout`
+
+> `>TTSB [VIEWTEST] ┕╾╾android.view.ViewStub`
+
+> `>TTSB [VIEWTEST] ┕╾╾android.widget.FrameLayout (ContentView)`
+
+> `>TTSB [VIEWTEST] ┕╾╾╾com.twitter.internal.android.widget.HiddenDrawerLayout`
+
+> `>TTSB [VIEWTEST] ┕╾╾╾╾android.widget.LinearLayout`
+
+> `>TTSB [VIEWTEST] ┕╾╾╾╾╾android.widget.LinearLayout`
+
+> `>TTSB [VIEWTEST] ┕╾╾╾╾╾╾android.widget.ImageView`
+
+> `>TTSB [VIEWTEST] ┕╾╾╾╾╾android.view.View`
+
+> `>TTSB [VIEWTEST] ┕╾╾╾╾╾com.mobeta.android.dslv.DragSortListView`
+
+> `[...]`
 
 As you can see, the `cview` would be the 5th one in the list (the one starting with `com.twitter.internal...`).
 It seems like it doesn't work.
