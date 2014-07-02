@@ -11,7 +11,7 @@ So there's the value `status`, which can be either `status:0` or `status:1`, whe
 If last case is true, there's also the value `s_color` - the color code for the status bar. Can be either `#AARRGGBB` or `#RRGGBB`, but I recommend using alpha as it is automatically parsed to color with alpha and otherwise it could confuse a bit when there appear new numbers coming from nowhere.
 The same is for navbar, too - `nav:0` or `nav:1`, and `n_color` for the color.
 You may see that the value is entered behind a colon.
-The multiple values are seperated with a semicolon.
+The multiple values are separated with a semicolon.
 
 So, as an example, a simple code line would look like this:
 `status:1;s_color:#FFFF0000;nav:1;n_color:#00000000`.
@@ -27,15 +27,15 @@ This is required because TTSB removes the unused layout space behind the status 
 
 Use the setting code command `view` to start a `ViewSettingsPack` element.
 After the colon behind `view`, you're now in a level-2-setting.
-The seperator between command and value is now `>`, the seperator between settings is a comma.
+The separator between command and value is now `>`, the separator between settings is a comma.
 
 The `ViewSettingsPack` knows 4 necessary settings:
 `from`: One of the values `decview`, `content`, `cview` (for more info, see below). This is the first View where TTSB should start counting the next setting -
 `levels`. This is an signed `int` value, saying how many levels TTSB should go down or up to find the View you're looking for. It uses `getParent()` for negative and `getChildAt(0)` for positive `levels` to find the view.
 `childindexes`: This is if you come to the point where the View you're looking for is not at child position 0 of another View, but maybe at 1 or 182. You can either specify just one single `int` value defining which child index TTSB should use at any call of `getChildAt(childindex)`, or you can pass an `int[]` array, which will be worked from 0 to it's end with every call of `getChildAt(childindexes[i])`.
-The array is then a level-3-setting: the seperator for values here is `&`.
+The array is then a level-3-setting: the separator for values here is `&`.
 Now, the last and most important one:
-`settings`: Here are located the settings for this view, also as level-3-settings. The seperator between command and value here is `=`, by the way.
+`settings`: Here are located the settings for this view, also as level-3-settings. The separator between command and value here is `=`, by the way.
 
 Here you can set 3 more values:
 `setFSW` to either `=0` or `=1` to set the `fitsSystemWindows` attribute of this View to `false` or `true`,
