@@ -1,4 +1,4 @@
-> Forking this gives me an error.
+> My IDE gives me an error on this project.
 > There's a missing class.
 Yes, there is, if you are on `construct/community` branch.
 The class `Database` is noted in the `.gitignore`, you can look into this file if you want.
