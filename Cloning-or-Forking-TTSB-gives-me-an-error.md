@@ -1,9 +1,12 @@
 > My IDE gives me an error on this project.
 > There's a missing class.
 
-Yes, there is, if you are on `construct/community` branch.
+Yes, there is, if you are on a state prior to 7edb14f.
 The class `Database` is noted in the `.gitignore`, you can look into this file if you want.
 This class is not synced with the repo on GitHub here.
+
+Later than this commit, there is an empty `Database` class.
+So, building will work out-of-the-box, but a self-build app cannot use the TTSB Community.
 
 > Why?
 
